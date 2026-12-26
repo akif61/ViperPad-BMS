@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="72" fill="#0B0D10"/>
-  <rect x="24" y="24" width="464" height="464" rx="52" fill="#151920" stroke="#2B3340" stroke-width="10"/>
-  <circle cx="256" cy="256" r="168" fill="none" stroke="#22C55E" stroke-width="6" opacity="0.35"/>
-  <circle cx="256" cy="256" r="108" fill="none" stroke="#22C55E" stroke-width="4" opacity="0.55" stroke-dasharray="10 10"/>
-  <path d="M256 76 L278 192 L374 268 L278 286 L288 378 L330 412 L256 394 L182 412 L224 378 L234 286 L138 268 L234 192 Z" fill="#F59E0B" stroke="#0B0D10" stroke-width="6"/>
-  <text x="256" y="458" text-anchor="middle" font-family="monospace" font-size="36" font-weight="700" fill="#22C55E" letter-spacing="6">VIPER 4.37</text>
-</svg>
